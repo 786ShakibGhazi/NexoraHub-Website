@@ -1,0 +1,11 @@
+.deps/
+__pycache__/
+*.png
+.env
+
+.vendor/
+.libs/
+.format/
+.venv/
+*.log
+.github/modernize/

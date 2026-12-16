@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nexora Hub</title>
+    <meta name="description" content="Free digital tools and browser games" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="icon" href="/static/n.svg" />
+    <link rel="manifest" href="/static/app.webmanifest" />
+  </head>
+  <body>
+    <aside></aside>
+    <header>
+      <button id="menu" aria-label="Toggle navigation">
+        <i data-lucide="panel-left"></i></button
+      ><b id="crumb"></b><span></span
+      ><button id="lookup" aria-label="Search">
+        <i data-lucide="search"></i></button
+      ><button id="theme" aria-label="Switch theme"></button
+      ><a href="/settings" class="avatar" aria-label="Local settings">N</a>
+    </header>
+    <main></main>
+    <footer>
+      Nexora Hub<span></span><a href="/privacy">Privacy</a
+      ><a href="/terms">Terms</a><a href="/about">About</a
+      ><a href="/contact">Contact</a>
+    </footer>
+    <dialog>
+      <input
+        type="search"
+        placeholder="Search tools and games…"
+        aria-label="Search tools"
+      />
+      <div></div>
+    </dialog>
+    <output id="toast"></output>
+    <script src="/static/icons.js"></script>
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>
